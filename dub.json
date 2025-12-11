@@ -1,0 +1,16 @@
+{
+  "name": "busto-browser-d",
+  "description": "Tiny experimental browser shell in D with SDL/GLFW window backends.",
+  "targetType": "executable",
+
+  "dependencies": {
+    "bindbc-sdl": "~>1.3.0",
+    "bindbc-glfw": "~>1.0.0"
+  },
+
+  "versions": [
+    "SDL_2",
+    "GLFW_33"
+  ]
+}
+
